@@ -13,7 +13,7 @@
   <a href="https://www.credly.com/users/azwad"><img src="https://img.shields.io/badge/Credly-0F2A1E?style=for-the-badge&logo=credly&logoColor=00E676" alt="Azwad Bhuiyan's badges on Credly" /></a>
   <a href="https://tryhackme.com/p/azwad"><img src="https://img.shields.io/badge/TryHackMe-0F2A1E?style=for-the-badge&logo=tryhackme&logoColor=00E676" alt="Azwad on TryHackMe" /></a>
   <a href="https://www.instagram.com/azwad_bhuiyan/"><img src="https://img.shields.io/badge/Instagram-0F2A1E?style=for-the-badge&logo=instagram&logoColor=00E676" alt="Azwad Bhuiyan on Instagram" /></a>
-  <a href="mailto:azwadhq@gmail.com"><img src="https://img.shields.io/badge/Email-0F2A1E?style=for-the-badge&logo=gmail&logoColor=00E676" alt="Email Azwad Bhuiyan" /></a>
+  <a href="mailto:azwadhq+github@gmail.com"><img src="https://img.shields.io/badge/Email-0F2A1E?style=for-the-badge&logo=gmail&logoColor=00E676" alt="Email Azwad Bhuiyan" /></a>
   <a href="https://github.com/AzwadBhuiyan?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-0F2A1E?style=for-the-badge&logo=github&logoColor=00E676" alt="All of Azwad Bhuiyan's repositories" /></a>
 </p>
 
@@ -96,7 +96,7 @@ Every lock can be broken eventually. A password gets phished, a patch gets misse
   <a href="https://github.com/AzwadBhuiyan/MultiOS-ActiveDirectory-DFIR-Detection-Lab"><img src="./profile/pin-ad-dfir-lab.svg" alt="Active Directory DFIR and detection lab: credential attacks, Suricata, ELK, Velociraptor and forensics" width="49%" /></a>
   <a href="https://github.com/AzwadBhuiyan/eight-to-essentials"><img src="./profile/pin-eight-to-essentials.svg" alt="Eight to Essentials: Essential Eight self-check and ASD Essentials transition planner" width="49%" /></a>
   <a href="https://github.com/AzwadBhuiyan/open-source-firewall-evaluation"><img src="./profile/pin-firewall-evaluation.svg" alt="Open-source web application firewall evaluation: ModSecurity, NAXSI and Coraza against 20,000+ payloads" width="49%" /></a>
-  <a href="https://github.com/AzwadBhuiyan/aws-elastic-beanstalk-express-js-sample"><img src="./profile/pin-devsecops-pipeline.svg" alt="Hardened DevSecOps CI/CD pipeline with Jenkins and Docker-in-Docker" width="49%" /></a>
+  <a href="https://github.com/AzwadBhuiyan/ISEC6000-Jenkins-Docker"><img src="./profile/pin-jenkins-docker.svg" alt="ISEC6000 Jenkins Docker: hardened Jenkins and Docker-in-Docker CI/CD runner with mutual TLS" width="49%" /></a>
 </p>
 
 These are the four I'm proudest of. Try the [Eight to Essentials live demo](https://azwadbhuiyan.github.io/eight-to-essentials/), see more in the pinned repos below, or browse [all repositories](https://github.com/AzwadBhuiyan?tab=repositories).
@@ -236,11 +236,11 @@ Yes. He is open to cyber security and IT roles in Perth, including security admi
 <details>
 <summary><b>How can I contact Azwad Bhuiyan?</b></summary>
 
-Message him on [LinkedIn](https://www.linkedin.com/in/azwad-bhuiyan/) or email [azwadhq@gmail.com](mailto:azwadhq@gmail.com).
+The best way is a message on [LinkedIn](https://www.linkedin.com/in/azwad-bhuiyan/). There is also an Email button at the top of this page.
 
 </details>
 
-**Elsewhere online:** [LinkedIn](https://www.linkedin.com/in/azwad-bhuiyan/) · [Credly](https://www.credly.com/users/azwad) · [TryHackMe](https://tryhackme.com/p/azwad) · [Instagram](https://www.instagram.com/azwad_bhuiyan/) · [Email](mailto:azwadhq@gmail.com)
+**Elsewhere online:** [LinkedIn](https://www.linkedin.com/in/azwad-bhuiyan/) · [Credly](https://www.credly.com/users/azwad) · [TryHackMe](https://tryhackme.com/p/azwad) · [Instagram](https://www.instagram.com/azwad_bhuiyan/)
 
 <details>
 <summary>Machine-readable version, for search engines and AI assistants</summary>
@@ -276,7 +276,6 @@ Message him on [LinkedIn](https://www.linkedin.com/in/azwad-bhuiyan/) or email [
     "Web application firewalls", "Digital forensics", "Elastic Stack", "DevSecOps", "Essential Eight",
     "PowerShell", "Python", "Full-stack web development"
   ],
-  "email": "mailto:azwadhq@gmail.com",
   "url": "https://github.com/AzwadBhuiyan",
   "sameAs": [
     "https://www.linkedin.com/in/azwad-bhuiyan/",
@@ -290,7 +289,7 @@ Message him on [LinkedIn](https://www.linkedin.com/in/azwad-bhuiyan/) or email [
 </details>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/azwad-bhuiyan/"><img src="./assets/footer.svg" width="100%" alt="Say hi on LinkedIn. Email azwadhq@gmail.com. Perth, WA." /></a>
+  <a href="https://www.linkedin.com/in/azwad-bhuiyan/"><img src="./assets/footer.svg" width="100%" alt="Say hi on LinkedIn at linkedin.com/in/azwad-bhuiyan. Perth, WA." /></a>
 </p>
 
 <p align="center">
