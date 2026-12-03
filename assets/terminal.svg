@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="330" viewBox="0 0 620 330" role="img" aria-label="Animated PowerShell terminal introducing Abdul Azwad Bhuiyan, a cyber security generalist in Perth, WA, focused on security administration, identity and access, and web security">
+<title>whoami: Abdul Azwad Bhuiyan, cyber security, Perth WA</title>
+<defs>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7F00FF"/><stop offset="0.5" stop-color="#E100FF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient>
+<clipPath id="win"><rect x="15.5" y="45" width="589" height="269.5" rx="10"/></clipPath>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000" flood-opacity="0.35"/></filter>
+</defs>
+<style>text{font-family:'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:15px;white-space:pre}.t{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Roboto,Arial,sans-serif;font-size:12.5px;fill:#8b949e}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.blink{animation:blink 1s step-end infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}.cover,.cur{display:none}}@keyframes p0{0%{opacity:0}2.222%{opacity:0}2.242%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.p0{animation:p0 18.0s linear infinite}@keyframes ty0{0%{transform:translateX(0)}4.167%{transform:translateX(0)}7.167%{transform:translateX(54px)}100%{transform:translateX(54px)}}.ty0{animation:ty0 18.0s steps(6,end) infinite}@keyframes cv0{0%{opacity:0}2.222%{opacity:0}2.242%{opacity:1}9.111%{opacity:1}9.131%{opacity:0}100%{opacity:0}}.cv0{animation:ty0 18.0s steps(6,end) infinite,cv0 18.0s linear infinite}@keyframes o1{0%{opacity:0}9.111%{opacity:0}9.131%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.o1{animation:o1 18.0s linear infinite}@keyframes p2{0%{opacity:0}11.333%{opacity:0}11.353%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.p2{animation:p2 18.0s linear infinite}@keyframes ty2{0%{transform:translateX(0)}13.278%{transform:translateX(0)}17.778%{transform:translateX(81px)}100%{transform:translateX(81px)}}.ty2{animation:ty2 18.0s steps(9,end) infinite}@keyframes cv2{0%{opacity:0}11.333%{opacity:0}11.353%{opacity:1}19.722%{opacity:1}19.742%{opacity:0}100%{opacity:0}}.cv2{animation:ty2 18.0s steps(9,end) infinite,cv2 18.0s linear infinite}@keyframes o3{0%{opacity:0}19.722%{opacity:0}19.742%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.o3{animation:o3 18.0s linear infinite}@keyframes p4{0%{opacity:0}21.944%{opacity:0}21.964%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.p4{animation:p4 18.0s linear infinite}@keyframes ty4{0%{transform:translateX(0)}23.889%{transform:translateX(0)}38.389%{transform:translateX(261px)}100%{transform:translateX(261px)}}.ty4{animation:ty4 18.0s steps(29,end) infinite}@keyframes cv4{0%{opacity:0}21.944%{opacity:0}21.964%{opacity:1}40.333%{opacity:1}40.353%{opacity:0}100%{opacity:0}}.cv4{animation:ty4 18.0s steps(29,end) infinite,cv4 18.0s linear infinite}@keyframes o5{0%{opacity:0}40.333%{opacity:0}40.353%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.o5{animation:o5 18.0s linear infinite}@keyframes p6{0%{opacity:0}42.556%{opacity:0}42.576%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.p6{animation:p6 18.0s linear infinite}@keyframes ty6{0%{transform:translateX(0)}44.500%{transform:translateX(0)}58.000%{transform:translateX(243px)}100%{transform:translateX(243px)}}.ty6{animation:ty6 18.0s steps(27,end) infinite}@keyframes cv6{0%{opacity:0}42.556%{opacity:0}42.576%{opacity:1}59.944%{opacity:1}59.964%{opacity:0}100%{opacity:0}}.cv6{animation:ty6 18.0s steps(27,end) infinite,cv6 18.0s linear infinite}@keyframes s7_0{0%{opacity:0}59.944%{opacity:0}59.964%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.s7_0{animation:s7_0 18.0s linear infinite}@keyframes s7_1{0%{opacity:0}62.167%{opacity:0}62.187%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.s7_1{animation:s7_1 18.0s linear infinite}@keyframes s7_2{0%{opacity:0}64.389%{opacity:0}64.409%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.s7_2{animation:s7_2 18.0s linear infinite}@keyframes fin{0%{opacity:0}67.722%{opacity:0}67.742%{opacity:1}95.5%{opacity:1}97.0%{opacity:0}100%{opacity:0}}.fin{animation:fin 18.0s linear infinite}</style>
+<rect x="14" y="10" width="592" height="306" rx="12" fill="#0d1117" filter="url(#sh)"/>
+<rect x="14" y="10" width="592" height="306" rx="12" fill="#0d1117"/>
+<path d="M14,44 V22 a12,12 0 0 1 12,-12 H594 a12,12 0 0 1 12,12 V44 Z" fill="#161b22"/>
+<line x1="14" y1="44" x2="606" y2="44" stroke="#30363d"/>
+<circle cx="34" cy="27" r="6" fill="#ff5f56"/>
+<circle cx="54" cy="27" r="6" fill="#ffbd2e"/>
+<circle cx="74" cy="27" r="6" fill="#27c93f"/>
+<text class="t" x="310.0" y="31.5" text-anchor="middle">PowerShell  |  azwad@perth</text>
+<g clip-path="url(#win)">
+<text class="p0" x="36" y="76" textLength="162" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#00D4FF">PS C:\Users\azwad&gt;</tspan></text>
+<text class="p0" x="207" y="76" textLength="54" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#e6edf3">whoami</tspan></text>
+<rect class="cover ty0" x="206" y="59" width="592" height="24" fill="#0d1117"/>
+<rect class="cur cv0" x="207" y="62" width="9" height="17" fill="#00D4FF" opacity="0"/>
+<text class="o1" x="36" y="102" textLength="468" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#e6edf3">Abdul Azwad Bhuiyan</tspan><tspan fill="#8b949e">  |  Cyber Security  |  Perth, WA</tspan></text>
+<text class="p2" x="36" y="128" textLength="162" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#00D4FF">PS C:\Users\azwad&gt;</tspan></text>
+<text class="p2" x="207" y="128" textLength="81" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#e6edf3">Get-Focus</tspan></text>
+<rect class="cover ty2" x="206" y="111" width="592" height="24" fill="#0d1117"/>
+<rect class="cur cv2" x="207" y="114" width="9" height="17" fill="#00D4FF" opacity="0"/>
+<text class="o3" x="36" y="154" textLength="495" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#00D4FF">Security Admin</tspan><tspan fill="#8b949e">  |  </tspan><tspan fill="#c084fc">Identity and Access</tspan><tspan fill="#8b949e">  |  </tspan><tspan fill="#3fb950">Web Security</tspan></text>
+<text class="p4" x="36" y="180" textLength="162" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#00D4FF">PS C:\Users\azwad&gt;</tspan></text>
+<text class="p4" x="207" y="180" textLength="261" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#e6edf3">Get-Learning | Measure-Object</tspan></text>
+<rect class="cover ty4" x="206" y="163" width="592" height="24" fill="#0d1117"/>
+<rect class="cur cv4" x="207" y="166" width="9" height="17" fill="#00D4FF" opacity="0"/>
+<text class="o5" x="36" y="206" textLength="234" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#8b949e">Count    : </tspan><tspan fill="#F2C811">always going up</tspan></text>
+<text class="p6" x="36" y="232" textLength="162" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#00D4FF">PS C:\Users\azwad&gt;</tspan></text>
+<text class="p6" x="207" y="232" textLength="243" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#e6edf3">Test-Access -User Recruiter</tspan></text>
+<rect class="cover ty6" x="206" y="215" width="592" height="24" fill="#0d1117"/>
+<rect class="cur cv6" x="207" y="218" width="9" height="17" fill="#00D4FF" opacity="0"/>
+<text class="s7_0" x="36" y="258" textLength="72" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3fb950">[OK]</tspan><tspan fill="#c9d1d9"> MFA</tspan></text>
+<text class="s7_1" x="135" y="258" textLength="207" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3fb950">[OK]</tspan><tspan fill="#c9d1d9"> Conditional Access</tspan></text>
+<text class="s7_2" x="369" y="258" textLength="171" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#3fb950">[OK]</tspan><tspan fill="#E100FF"> Access granted</tspan></text>
+<text class="fin" x="36" y="284" textLength="162" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#00D4FF">PS C:\Users\azwad&gt;</tspan></text>
+<g class="fin"><rect class="blink" x="207" y="270" width="9" height="17" fill="#00D4FF"/></g>
+</g>
+<rect x="14" y="10" width="592" height="306" rx="12" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+</svg>
