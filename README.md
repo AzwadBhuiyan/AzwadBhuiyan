@@ -297,4 +297,5 @@ The best way is a message on [LinkedIn](https://www.linkedin.com/in/azwad-bhuiya
 </p>
 
 
+<p align="center"><i>Locks break. Resilient systems keep running.</i></p>
 <p align="center"><sub>Last updated: December 2026</sub></p>
