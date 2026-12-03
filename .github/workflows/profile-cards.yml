@@ -56,12 +56,12 @@ jobs:
           path: profile/pin-firewall-evaluation.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Repo card - DevSecOps pipeline
+      - name: Repo card - Jenkins Docker runner
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=AzwadBhuiyan&repo=aws-elastic-beanstalk-express-js-sample&bg_color=0d1117&title_color=00E676&icon_color=22D3EE&text_color=c9d1d9&border_color=1f3a2d&border_radius=10&description_lines_count=3
-          path: profile/pin-devsecops-pipeline.svg
+          options: username=AzwadBhuiyan&repo=ISEC6000-Jenkins-Docker&bg_color=0d1117&title_color=00E676&icon_color=22D3EE&text_color=c9d1d9&border_color=1f3a2d&border_radius=10&description_lines_count=3
+          path: profile/pin-jenkins-docker.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
