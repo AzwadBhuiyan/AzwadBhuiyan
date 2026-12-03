@@ -1,0 +1,73 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # every day, about 2am Perth time
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+  push:
+    paths:
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Snake animation
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake.svg
+            profile/snake-dark.svg?palette=github-dark&color_snake=#00D4FF&color_dots=#161b22,#3b1f6b,#6a2bb3,#a64dff,#e100ff
+
+      - name: Streak stats
+        uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: user=AzwadBhuiyan&background=0D1117&border=30363D&stroke=30363D&ring=E100FF&fire=00D4FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D4FF&sideLabels=E100FF&dates=8B949E
+          path: profile/streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card - AD DFIR lab
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=AzwadBhuiyan&repo=MultiOS-ActiveDirectory-DFIR-Detection-Lab&bg_color=0d1117&title_color=00D4FF&icon_color=E100FF&text_color=c9d1d9&border_color=30363d
+          path: profile/pin-ad-dfir-lab.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card - Eight to Essentials
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=AzwadBhuiyan&repo=eight-to-essentials&bg_color=0d1117&title_color=00D4FF&icon_color=E100FF&text_color=c9d1d9&border_color=30363d
+          path: profile/pin-eight-to-essentials.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card - WAF evaluation
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=AzwadBhuiyan&repo=open-source-firewall-evaluation&bg_color=0d1117&title_color=00D4FF&icon_color=E100FF&text_color=c9d1d9&border_color=30363d
+          path: profile/pin-firewall-evaluation.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin card - DevSecOps pipeline
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=AzwadBhuiyan&repo=aws-elastic-beanstalk-express-js-sample&bg_color=0d1117&title_color=00D4FF&icon_color=E100FF&text_color=c9d1d9&border_color=30363d
+          path: profile/pin-devsecops-pipeline.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/
+          git diff --staged --quiet || git commit -m "Update profile cards"
+          git push
