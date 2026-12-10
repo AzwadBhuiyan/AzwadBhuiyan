@@ -90,15 +90,26 @@ Every lock can be broken eventually. A password gets phished, a patch gets misse
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## <img src="./assets/hex.svg" width="20" height="20" alt="" /> Featured project: Kormonno
+## <img src="./assets/hex.svg" width="20" height="20" alt="" /> Featured projects
 
-<a href="https://github.com/AzwadBhuiyan/kormonno"><img src="https://raw.githubusercontent.com/AzwadBhuiyan/kormonno/main/kormonno-home.jpg" alt="Kormonno home page with search, a Get the app button and a district map of open activities" width="100%"></a>
-
-**[Kormonno](https://kormonno.com)** is a volunteering platform I designed and built end to end. It connects volunteers and organisations across Bangladesh, with an interactive district map of open activities, groups, activity requests, an admin dashboard and an installable app for Android and iPhone.
-
-- **Stack:** Laravel, PHP 8.3, Blade, Tailwind CSS, Vite, PWA
-- **Security:** reviewed against the OWASP Top 10:2025, with server-side access control, rate limiting, two-factor sign-in, a request firewall and safe uploads
-- **Links:** [Live site](https://kormonno.com) · [Project write-up](https://github.com/AzwadBhuiyan/kormonno)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/AzwadBhuiyan/eight-to-essentials"><img src="https://raw.githubusercontent.com/AzwadBhuiyan/eight-to-essentials/main/docs/images/home.png" alt="Eight to Essentials home screen" width="100%"></a>
+<h3><a href="https://github.com/AzwadBhuiyan/eight-to-essentials">Eight to Essentials</a></h3>
+<p>Check your organisation against the ASD Essential Eight and plan the move to ASD Essentials. A free self-assessment and transition planner that runs entirely in the browser, with no sign-up.</p>
+<p><b>Stack:</b> TypeScript, GitHub Pages</p>
+<p><a href="https://azwadbhuiyan.github.io/eight-to-essentials/">Live app</a> · <a href="https://github.com/AzwadBhuiyan/eight-to-essentials">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/AzwadBhuiyan/kormonno"><img src="https://raw.githubusercontent.com/AzwadBhuiyan/kormonno/main/kormonno-home.jpg" alt="Kormonno home page with a district map of open activities" width="100%"></a>
+<h3><a href="https://github.com/AzwadBhuiyan/kormonno">Kormonno</a></h3>
+<p>A volunteering platform connecting volunteers and organisations across Bangladesh. Designed and built end to end, with an installable app, and security reviewed against the OWASP Top 10:2025.</p>
+<p><b>Stack:</b> Laravel, PHP 8.3, Tailwind CSS, PWA</p>
+<p><a href="https://kormonno.com">Live site</a> · <a href="https://github.com/AzwadBhuiyan/kormonno">Project write-up</a></p>
+</td>
+</tr>
+</table>
 
 
 ## <img src="./assets/hex.svg" width="20" height="20" alt="" /> Projects
