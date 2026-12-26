@@ -25,20 +25,20 @@ Now I work as an AI Trainer at **Mercor**, where I check AI-written code for sec
 
 ## <img src="./assets/hex.svg" width="20" height="20" alt="" /> Projects
 
-I like projects where I can measure whether something works. Sometimes the answer is that it didn't, and those taught me the most.
+I like projects where you can measure whether something works. Sometimes the answer is that it didn't.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/AzwadBhuiyan/MultiOS-ActiveDirectory-DFIR-Detection-Lab"><img src="./assets/project-ad-lab.svg" width="100%" alt="A passive sensor hid 0 of 1,000 ports from a port scan. The same rules on an inline sensor hid 804." /></a>
 <h3><a href="https://github.com/AzwadBhuiyan/MultiOS-ActiveDirectory-DFIR-Detection-Lab">Active Directory detection lab</a></h3>
-<p>A Windows domain, an attacker and a sensor in one isolated network. My first rules raised alerts but blocked nothing. The write-up shows how I found out and fixed it, plus the disk and memory forensics of a break-in.</p>
+<p>A Windows domain, an attacker and a sensor in one isolated network. My first rules raised alerts but blocked nothing. The write-up shows why, and how it was fixed, plus the disk and memory forensics of a break-in.</p>
 <p><b>Suricata, Sysmon, Elastic Stack, Plaso, Volatility</b></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/AzwadBhuiyan/open-source-firewall-evaluation"><img src="./assets/project-waf.svg" width="100%" alt="26,110 attack payloads against two free firewalls. ModSecurity blocked 66.5 percent and NAXSI 73.6 percent of the SQL injection payloads." /></a>
 <h3><a href="https://github.com/AzwadBhuiyan/open-source-firewall-evaluation">Web application firewall evaluation</a></h3>
-<p>My capstone group sent the same attacks to two free firewalls. Going back to the raw data, I found that our first headline number was wrong. The README explains why, and a script now recalculates every figure.</p>
+<p>My capstone group sent the same attacks to two free firewalls. A second look at the raw data showed that our first headline number was wrong. The README explains why, and a script now recalculates every figure.</p>
 <p><b>ModSecurity, OWASP CRS, NAXSI, Python</b></p>
 </td>
 </tr>
@@ -65,8 +65,8 @@ I like projects where I can measure whether something works. Sometimes the answe
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/AzwadBhuiyan/Lost-And-Found"><img src="./assets/project-lost-found.svg" width="100%" alt="10 of 12 access tests failed on the code from 2022. All 12 pass after the fixes in 2026." /></a>
-<h3><a href="https://github.com/AzwadBhuiyan/Lost-And-Found">Reviewing my own old code</a></h3>
-<p>I went back to a university project from 2022 with a security eye. Any user could delete anyone's post, and the admin pages had no lock. Now they do, with tests that prove it.</p>
+<h3><a href="https://github.com/AzwadBhuiyan/Lost-And-Found">An old project, reviewed</a></h3>
+<p>A university project from 2022, looked at again with a security eye. Any user could delete anyone's post, and the admin pages had no lock. Now they do, with tests that prove it.</p>
 <p><b>Laravel, broken access control, PHPUnit</b></p>
 </td>
 </tr>
@@ -109,7 +109,7 @@ A password gets phished, a patch gets missed, a supplier gets breached. So I don
   <img src="https://skillicons.dev/icons?i=linux,kali,bash,powershell,py,docker,jenkins,elasticsearch,php,laravel,js,ts,mysql,git&perline=14&theme=dark" alt="Linux, Kali, Bash, PowerShell, Python, Docker, Jenkins, Elasticsearch, PHP, Laravel, JavaScript, TypeScript, MySQL and Git" />
 </p>
 
-| | |
+| Area | Tools |
 |---|---|
 | **Detection and forensics** | Suricata, Sysmon, Windows Event Forwarding, auditd, Elastic Stack, Velociraptor, Plaso, Volatility, Wireshark |
 | **Web security** | OWASP ZAP, Burp Suite, ModSecurity with OWASP CRS, NAXSI |
