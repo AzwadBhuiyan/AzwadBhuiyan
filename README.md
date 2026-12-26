@@ -17,7 +17,7 @@
 
 I built websites in Bangladesh for almost seven years. The longer I built them, the more I wanted to know how they were attacked. That question brought me to Perth and to a Master of Computing in Cyber Security at Curtin University. I have finished the coursework and graduate in February 2027.
 
-Now I work as an AI Trainer at **Mercor**, where I check AI-written code for security mistakes. I also lead the web and cyber security sessions at **CoderDojo WA** and volunteer with the **ISACA Perth Chapter**. Away from the keyboard you'll find me with Linkin Park playing, admiring watches and cars (the Porsche 918 is still my favourite), or practising the bits of Vietnamese, Japanese and Mandarin my friends here have taught me.
+Now I work as an AI Trainer at **Mercor**, where I check AI-written code for security mistakes. I also lead the web and cyber security sessions at **CoderDojo WA** and volunteer with the **ISACA Perth Chapter**. Away from the keyboard you'll find me with Linkin Park playing, admiring watches and cars (the Porsche 918 is still my favourite), or practising the bits of Japanese and Mandarin my friends here have taught me.
 
 <p align="center">
   <img src="./assets/highlights.svg" width="100%" alt="Highlights: 26,000+ attack payloads tested against 2 open-source web application firewalls. Team Lead, ISACA CommunITy Day 2026. Technical Program Lead, CoderDojo WA. AI Trainer at Mercor." />
